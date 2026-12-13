@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Endless Runner</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="game-container">
+
+        <header>
+            <h1>⚡ ENDLESS RUNNER</h1>
+            <p>Run • Jump • Collect • Survive</p>
+        </header>
+
+        <div class="dashboard">
+
+            <div class="stat">
+                <span>SCORE</span>
+                <strong id="score">0</strong>
+            </div>
+
+            <div class="stat">
+                <span>COINS</span>
+                <strong id="coins">0</strong>
+            </div>
+
+            <div class="stat">
+                <span>LIVES</span>
+                <strong id="lives">❤️❤️❤️</strong>
+            </div>
+
+            <div class="stat">
+                <span>BEST</span>
+                <strong id="best">0</strong>
+            </div>
+
+        </div>
+
+        <div class="canvas-wrapper">
+
+            <canvas id="gameCanvas" width="900" height="450">
+            </canvas>
+
+            <div id="startScreen" class="overlay">
+
+                <h2>READY TO RUN?</h2>
+
+                <p>A new adventure begins!</p>
+
+                <button id="startBtn">
+                    START GAME
+                </button>
+
+            </div>
+
+            <div id="gameOverScreen" class="overlay hidden">
+
+                <h2>GAME OVER!</h2>
+
+                <p>Your final score:</p>
+
+                <h1 id="finalScore">0</h1>
+
+                <button id="restartBtn">
+                    PLAY AGAIN
+                </button>
+
+            </div>
+
+            <div id="pauseScreen" class="overlay hidden">
+
+                <h2>PAUSED</h2>
+
+                <button id="resumeBtn">
+                    RESUME
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="controls">
+
+            <button id="jumpBtn">⬆ JUMP</button>
+
+            <button id="pauseBtn">⏸ PAUSE</button>
+
+        </div>
+
+        <p class="instructions">
+            Keyboard: SPACE / UP = Jump | P = Pause
+        </p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
